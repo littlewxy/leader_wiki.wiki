@@ -1,1 +1,3 @@
-Welcome to the leader_wiki wiki!
+欢迎来到领先未来的WiKi.
+* 商品
+* 项目
